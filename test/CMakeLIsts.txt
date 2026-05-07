@@ -1,0 +1,5 @@
+
+option(BUILD_TEST1 "构建测试1" ON)
+if(BUILD_TEST1)
+    add_subdirectory(test1)
+endif()
